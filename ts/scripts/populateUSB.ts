@@ -2,11 +2,11 @@ import si from 'systeminformation';
 import clc from 'cli-color';
 import drivelist from 'drivelist'
 
+// Interfacing with the 
 interface Platform {
     name: string;
     versions: number[];
 }
-
 
 /* 
     SUPPORTTED OPERATING SYSTEMS CAN BE ADDED. 
