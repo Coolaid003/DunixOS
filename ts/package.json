@@ -1,0 +1,18 @@
+{
+  "name": "\x1B[6;11r\x1B[6;9r\x1B[6;10r\x1B[6;11r",
+  "module": "main.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@types/cli-color": "^2.0.6",
+    "cli-color": "^2.0.4",
+    "colors-cli": "^1.0.33",
+    "drivelist": "^12.0.2",
+    "systeminformation": "^5.25.11"
+  }
+}
