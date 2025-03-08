@@ -11,7 +11,7 @@
 
 
 ## Contributors
-| Name      | Console       | Git | Project                                                                  |
-| --------- | ------------- | --- | ------------------------------------------------------------------------ |
-| Playfairs | Xbox Series S | [GitHub](https://github.com/playfairs) | Exploit tester, and Developer         |
-| InvraNet  | N/A | [GitHub](https://github.com/InvraNet) [GitLab](https://gitlab.com/InvraNet)| Developer   |
+| Name      | Console       | Git | Project                                                                  | Website                             |
+| --------- | ------------- | --- | ------------------------------------------------------------------------ | ----------------------------------- |
+| Playfairs | Xbox Series S | [GitHub](https://github.com/playfairs) | Exploit tester, and Developer         | [Playfairs.cc](https://playfairs.cc)| 
+| InvraNet  | N/A | [GitHub](https://github.com/InvraNet) [GitLab](https://gitlab.com/InvraNet)| Developer   | [Invra.net](https://invra.net)      |
