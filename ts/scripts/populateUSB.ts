@@ -18,6 +18,18 @@ const supportedPlatforms: Platform[] = [
     {
         name: "NixOS",
         versions: [25.05]
+    },
+    {
+        name: "MacOS",
+        versions: [15.4]
+    },
+    {
+        name: "Kali Linux",
+        versions: [2023.2]
+    },
+    {
+        name: "Durango",
+        versions: [10.0]
     }
 ];
 
