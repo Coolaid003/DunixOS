@@ -36,7 +36,7 @@ This project is for educational purposes and aims to give users full control ove
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/playfairs/DunixOS.git
+git clone git@github.com:playfairs/DunixOS.git
 cd DunixOS
 ```
 
